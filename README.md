@@ -13,6 +13,11 @@ Me chamo Ângelo Gabriel Deovalino, tenho 24 anos. Atualmente estou cursando An�
   </a>
 </p>
 
+<div align="center">
+  <img src="./typing.gif" width="400" alt="Meu GIF" />
+</div>
+
+
 ---
 
 ### 🤖 Linguagens e Tecnologias
