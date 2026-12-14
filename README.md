@@ -15,6 +15,13 @@ Me chamo Ângelo Gabriel Deovalino, tenho 24 anos. Atualmente estou cursando An�
   </a>
 </p>
 
+<br/>
+<br/>
+
+---
+| Cursos | Certificados |
+| ------ | ------------ |
+| Lógica de Programação | [Ver Certificado](https://hermes.dio.me/certificates/POINVWGV.pdf)
 
 ---
 
