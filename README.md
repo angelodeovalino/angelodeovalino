@@ -1,8 +1,10 @@
-# 🧑🏻‍💻 Ângelo Deovalino
+# 🧑🏻‍💻 Hello World, Ângelo Deovalino!
 
 **`Desenvolvedor Backend`**
 
 Me chamo Ângelo Gabriel Deovalino, tenho 24 anos. Atualmente estou cursando Análise e Desenvolvimento de Sistemas na Estácio.
+
+![Gif Gatinho Digitando](https://media.tenor.com/_w5FX6eDnN8AAAAM/cat-gaming.gif)
 
 <p align="left">
   <a href="https://instagram.com/angelodeovalino" target="_blank">
