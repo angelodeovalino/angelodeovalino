@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Backend`**
 
-Me chamo Ângelo Gabriel Deovalino, tenho 24 anos. Atualmente estou cursando Análise e Desenvolvimento de Sistemas na Estácio.
+Me chamo Ângelo Deovalino, tenho 24 anos. Atualmente estou cursando Análise e Desenvolvimento de Sistemas na Estácio.
 
 ![Gif Gatinho Digitando](https://media.tenor.com/_w5FX6eDnN8AAAAM/cat-gaming.gif)
 
